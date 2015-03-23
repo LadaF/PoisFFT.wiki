@@ -1,6 +1,10 @@
 The PoisFFT library solves the Poisson equation on a uniform Cartesian grid
 using the Fast Fourier Transform. It calls the library FFTW3 and (if MPI is used)
 also PFFT.
+
+The description of the methods used and several tests are included in paper [http://arxiv.org/abs/1409.8116](http://arxiv.org/abs/1409.8116). The final revised version is to appear in Applied Mathematics and Computation.
+
+
 The Poisson equation used is
 
    _∆φ = b_
