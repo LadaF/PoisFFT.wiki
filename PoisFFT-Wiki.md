@@ -4,9 +4,10 @@ also PFFT.
 
 The description of the methods used and several tests are included in paper 
 
-  Vladimir Fuka: PoisFFT - a free parallel fast Poisson solver, Applied Mathematics and Computation, 2015
+  **Vladimir Fuka: PoisFFT - a free parallel fast Poisson solver, Applied Mathematics and Computation, 2015**
 
   available online: [http://dx.doi.org/10.1016/j.amc.2015.03.011](http://dx.doi.org/10.1016/j.amc.2015.03.011)
+
   preprint: [http://arxiv.org/abs/1409.8116](http://arxiv.org/abs/1409.8116).
 
 
